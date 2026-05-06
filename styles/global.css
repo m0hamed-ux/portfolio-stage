@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+h1 {
+    font-family: "Lato", sans-serif;
+    line-height: 1.2;
+}
+
+.skill-container {
+    position: relative;
+    border-bottom: 1px solid white;
+}
+
+.skill-container::before {
+    content: "";
+    background: white;
+    width: 100%;
+    position: absolute;
+    height: 0;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.skill-container:hover::before {
+    height: 100%;
+    transition: height 0.3s ease;
+}
+.lng-icons {
+    opacity: 0;
+    position: relative;
+}
+
+.skill-container:hover .lng-icons {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+/* scrolling track */
+.lng-track {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    /* make the track twice as wide by duplicating content in HTML and translate by 50% */
+    animation: scroll-left 12s linear infinite;
+}
+
+.lng-track > * {
+    flex-shrink: 0;
+}
+
+@keyframes scroll-left {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* fading gradient at edges */
+.lng-icons::before,
+.lng-icons::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 48px;
+    pointer-events: none;
+    z-index: 2;
+}
+.lng-icons::before {
+    left: 0;
+    background: linear-gradient(to right, rgb(255, 255, 255), rgba(0,0,0,0));
+}
+.lng-icons::after {
+    right: 0;
+    background: linear-gradient(to left, rgb(255, 255, 255), rgba(0,0,0,0));
+}
+
+/* when the section background changes, the gradients will keep the edge fade look */
+.skill-container:hover .lng-track {
+    /* subtle speed-up on hover */
+    animation-duration: 3s;
+}

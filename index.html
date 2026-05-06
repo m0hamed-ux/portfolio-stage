@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles/global.css">
+</head>
+<body class="bg-black relative min-h-screen">
+    <header class="bg-transparent z-10 w-full h-20 fixed bottom-0 flex items-center justify-center">
+        <div class="w-max h-max bg-white/80 backdrop-blur p-4 py-3 rounded-xl flex items-center gap-4">
+            <a href="#about" class="flex flex-col items-center">
+                <i data-lucide="user"></i>
+                <span>About</span>
+            </a>
+            <a href="#skills" class="flex flex-col items-center">
+                <i data-lucide="code"></i>
+                <span>Skills</span>
+            </a>
+            <a href="#work" class="flex flex-col items-center">
+                <i data-lucide="briefcase"></i>
+                <span>Work</span>
+            </a>
+            <a href="#contact" class="flex flex-col items-center">
+                <i data-lucide="mail"></i>
+                <span>Contact</span>
+            </a>
+        </div>
+    </header>
+    <main class="w-full min-h-screen">
+       <section id="hero" class="w-full bg-[url('https://www.elkhamlichi.tech/background.svg')] bg-cover bg-center h-screen flex items-center justify-center relative">
+        <div class="relative">
+            <h1 class="text-8xl text-red-500 font-bold text-center">Mohamed <br>EL KHAMLICHI</h1>
+            <span class="text-md text-black bg-white p-1 top-[50%] absolute -rotate-8 left-[50%] -translate-x-1/2 -translate-y-1/2">full-stack developer</span>
+        </div>
+        <div class="h-min w-full absolute bottom-0 flex items-center justify-between p-8">
+            <div class="flex flex-col gap-3">
+                <h1 class="text-4xl font-bold text-white uppercase">
+                    You imagine it, <br>I build it.
+                </h1>
+                <div class="flex items-center gap-3">
+                    <button class="bg-white text-xl w-max p-2 rounded-full flex items-center gap-2 hover:gap-4 transition-all duration-300 cursor-pointer">
+                        <span class="text-red-500">Contact me</span>
+                        <i data-lucide="move-up-right" class="bg-red-500 text-white rounded-full p-1"></i>
+                    </button>
+                    <a href="#work" class="text-white text-xl underline w-max flex gap-2 hover:gap-4 transition-all duration-300 cursor-pointer items-center">
+                        <span>See my work</span>
+                        <i data-lucide="move-down-right" class="text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+       </section>
+       <section id="about" class="w-full px-4 grid md:grid-cols-3 grid-cols-1 gap-4 h-min justify-center bg-white">
+        <div>
+            <img src="/assets/profile.png" alt="" class="w-[200%]">
+        </div>
+        <div class="flex flex-col gap-2 p-4">
+            <h1 class="text-4xl font-bold"><span class="">Hello!</span> <span class="underline">I'm Mohamed</span></h1>
+            <p>I am a <b>full-stack development</b> student passionate about building modern, <b>high-performance</b> web experiences. I enjoy turning ideas into real, interactive products and continuously push myself to learn and <b>experiment</b> with new technologies.</p>
+            <p>I combine <b>technical skills</b> with creativity to build not just functional, but engaging digital experiences. I pay strong attention to <b>performance, user experience, and modern design trends </b>. I'm always improving, adapting quickly, and committed to delivering clean, efficient, and scalable code.</p>
+            <h1 class="text-2xl font-bold mt-4">Hobbies</h1>
+            <p>When I'm not coding, you can find me drawing, playing video games, or walking somewhere in the city.</p>
+        </div>
+        <div class="flex flex-col gap-2 p-4">
+            <h1 class="text-2xl font-bold">Education</h1>
+            <ul class="flex flex-col gap-3">
+                <li class="flex gap-4">
+                    <h2 class="text-2xl text-red-500 font-bold">2024</h2>
+                    <div>
+                        <h2 class="font-medium">High School Diploma</h2>
+                        <p class="text-gray-500 italic">AL MORABITIN HIGH SCHOOL</p>
+                        <p>Graduated with a focus on physics, achieving top marks in all subjects.</p>
+                    </div>
+                </li>
+                <li class="flex gap-4">
+                    <h2 class="text-2xl text-red-500 font-bold text-right">2024 <br>NOW</h2>
+                    <div>
+                        <h2 class="font-medium">Full stack development student</h2>
+                        <p class="text-gray-500 italic">ISMONTIC</p>
+                        <p>Currently studying full stack development, gaining hands-on experience with modern web technologies and best practices.</p>
+                    </div>
+                </li>
+            </ul>
+            <h1 class="text-2xl font-bold">What do I do?</h1>
+            <p>I design and develop full-stack web applications using technologies like <b>React, Next.js, Node.js, Express, MongoDB (MERN)</b>, as well as <b>Laravel and MySQL</b>. I focus on building fast, responsive, and scalable applications with clean architecture. I also work on creative front-end development, animations, and interactive UI experiences.</p>
+        </div>
+       </section>
+       <section id="skills" class="bg-black h-screen p-4 text-white flex flex-col justify-center gap-4">
+        <h1 class="text-6xl font-bold uppercase">things I can do <br>(Skills)</h1>
+        <ul class="p-4">
+            <li onclick="" class="skill-container text-white hover:text-red-500 transition-colors duration-300 flex flex flex-col py-6">
+                <div class="flex items-center justify-between w-full">
+                    <h2 class="flex gap-3 items-center skill-title z-1">
+                        <span class="text-sm">(01)</span>
+                        <span class="text-4xl">Frontend Development</span>
+                    </h2>
+                    <div class="lng-icons relative overflow-hidden z-1 w-[240px]">
+                        <div class="lng-track flex gap-4 items-center">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/javascript-logo-aTvw830210.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/css-logo-PMH6780634.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/react-icon-2z46301699.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/nextjs-logo-icon-4iCw221466.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/tailwindcss-logo-xM0R014051.webp" alt="">
+    
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/javascript-logo-aTvw830210.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/css-logo-PMH6780634.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/react-icon-2z46301699.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/nextjs-logo-icon-4iCw221466.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/tailwindcss-logo-xM0R014051.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-details z-1 px-2 h-0 mt-2 overflow-hidden transition-all duration-300">
+                    <span class="bg-red-500 text-white p-2 rounded py-1">React</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Next.js</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Tailwind CSS</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">JavaScript</span>
+                </div>
+            </li>
+            <li onclick="" class="skill-container text-white hover:text-red-500 transition-colors duration-300 flex flex flex-col py-6">
+                <div class="flex items-center justify-between w-full">
+                    <h2 class="flex gap-3 items-center skill-title z-1">
+                        <span class="text-sm">(02)</span>
+                        <span class="text-4xl">Backend Development</span>
+                    </h2>
+                    <div class="lng-icons relative overflow-hidden z-1 w-[240px]">
+                        <div class="lng-track flex gap-4 items-center">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/php-logo-rcNx301690.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/laravel-logo-bGyh830211.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/nodejs-logo-2OjR221467.webp" alt="">
+
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/php-logo-rcNx301690.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/laravel-logo-bGyh830211.webp" alt="">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/nodejs-logo-2OjR221467.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-details z-1 px-2 h-0 mt-2 overflow-hidden transition-all duration-300">
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Node.js</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Express</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Laravel</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">PHP</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">MySQL</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">MongoDB</span>
+                </div>
+            </li>
+            <li onclick="" class="skill-container text-white hover:text-red-500 transition-colors duration-300 flex flex flex-col py-6">
+                <div class="flex items-center justify-between w-full">
+                    <h2 class="flex gap-3 items-center skill-title z-1">
+                        <span class="text-sm">(03)</span>
+                        <span class="text-4xl">Mobile & web Design</span>
+                    </h2>
+                    <div class="lng-icons relative overflow-hidden z-1 w-[240px]">
+                        <div class="lng-track flex gap-4 items-center">
+                            <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/figma-logo-VFij788691.webp" alt="">
+                        <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/react-icon-2z46301699.webp" alt="">
+                        <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/framer-logo-MKDU603098.webp" alt="">
+                        <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/wordpress-logo-EPJ2014055.webp" alt="">
+
+                        <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/figma-logo-VFij788691.webp" alt="">
+                        <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/framer-logo-MKDU603098.webp" alt="">
+                        <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/react-icon-2z46301699.webp" alt="">
+                        <img class="w-[30px] flex-shrink-0" src="https://svgstack.com/media/img/wordpress-logo-EPJ2014055.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-details z-1 px-2 h-0 mt-2 overflow-hidden transition-all duration-300">
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Figma</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Framer</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">WordPress</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">UI/UX Design</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">React native</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Expo</span>
+                </div>
+            </li>
+            <li onclick="" class="skill-container text-white hover:text-red-500 transition-colors duration-300 flex flex flex-col py-6">
+                <div class="flex items-center justify-between w-full">
+                    <h2 class="flex gap-3 items-center skill-title z-1">
+                        <span class="text-sm">(04)</span>
+                        <span class="text-4xl">Soft-skills</span>
+                    </h2>
+                </div>
+                <div class="skill-details z-1 px-2 h-0 mt-2 overflow-hidden transition-all duration-300">
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Problem-solving</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Teamwork</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Communication</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Adaptability</span>
+                    <span class="bg-red-500 text-white p-2 rounded py-1">Time management</span>
+                </div>
+            </li>
+        </ul>
+       </section>
+       <section id="work" class="bg-white">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:p-16">
+                <div class="flex flex-col gap-4">
+                    <div class="flex flex-col gap-2 p-8">
+                        <div class="w-full aspect-square rounded-2xl bg-[url('https://www.elkhamlichi.tech/projects/swipyeat.png')] bg-cover bg-center"></div>
+                        <h1 class="text-3xl font-medium "><span class="text-red-500">Swipyeat</span> - SaaS Application for Restaurant Management</h1>
+                        <p class="text-gray-700">A comprehensive solution for managing restaurant operations, including order processing, inventory management, and customer relationship management.</p>
+                        <div>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">nextJS</span>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">Tailwind CSS</span>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">Supabase</span>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">Clerk</span>
+                        </div>
+                        <a href="https://swipyeat.com" class="w-max bg-red-500 rounded-full p-2 flex items-center gap-2 mt-2">
+                            <span class="text-white">See project</span>
+                            <i data-lucide="move-up-right" class="text-red-500 bg-white rounded-full p-1"></i>
+                        </a>
+                    </div>
+                    <div class="flex flex-col gap-2 p-8">
+                        <div class="w-full aspect-square rounded-2xl bg-[url('https://www.elkhamlichi.tech/projects/hangoutbff.png')] bg-cover bg-center"></div>
+                        <h1 class="text-3xl font-medium "><span class="text-red-500">hangoutBFF</span> - Social platform for meeting people</h1>
+                        <p class="text-gray-700">A social platform that connects people with similar interests and facilitates the organization of meetups and events.</p>
+                        <div>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">React native</span>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">Expo</span>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">Neon db</span>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">Clerk</span>
+                        </div>
+                        <a href="https://hangoutbff.vercel.app" class="w-max bg-red-500 rounded-full p-2 flex items-center gap-2 mt-2">
+                            <span class="text-white">See project</span>
+                            <i data-lucide="move-up-right" class="text-red-500 bg-white rounded-full p-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h1 class="text-5xl font-bold p-8 uppercase md:block hidden">* Some selected projects that I've built</h1>
+                    <div class="flex flex-col gap-2 p-8">
+                        <div class="w-full aspect-square rounded-2xl bg-[url('https://www.elkhamlichi.tech/projects/figrbay.png')] bg-cover bg-center"></div>
+                        <h1 class="text-3xl font-medium "><span class="text-red-500">Figrbay</span> - A marketplace for buying and selling figs</h1>
+                        <p class="text-gray-700">Figrbay is a modern marketplace that connects fig growers and buyers, facilitating seamless transactions and promoting local agriculture.</p>
+                        <div>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">Laravel</span>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">PHP</span>
+                            <span class="bg-gray-200 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded">MySQL</span>
+                        </div>
+                        <a href="https://frigbay.com" class="w-max bg-red-500 rounded-full p-2 flex items-center gap-2 mt-2">
+                            <span class="text-white">See project</span>
+                            <i data-lucide="move-up-right" class="text-red-500 bg-white rounded-full p-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="h-scree grid md:grid-cols-2 gap-8">
+            <div class="flex flex-col p-8 justify-center ">
+                <h1 class="w-full text-8xl text-white font-bold">LET'S WORK TOGETHER</h1>
+                <p class="text-gray-300 text-2xl mt-4">I'm always open to discussing new opportunities and interesting projects.</p>
+                <a href="mailto:your.email@example.com" class="bg-red-500 w-max text-white rounded-full p-4 py-3 text-xl flex items-center gap-4 mt-8 hover:gap-6 transition-all duration-300">
+                    <span>Get in touch</span>
+                    <i data-lucide="move-up-right" class="text-red-500 bg-white rounded-full p-1"></i>
+                </a>
+            </div>
+            <div class="flex flex-col gap-4 p-8 justify-center">
+                <label for="name" class="text-white text-lg">Full Name</label>
+                <input type="text" placeholder="Enter your full name" id="name" class="ring-white ring-1 p-3 placeholder:text-gray-500">
+                <label for="email" class="text-white text-lg">Email</label>
+                <input type="email" placeholder="Enter your email" id="email" class="ring-white ring-1 p-3 placeholder:text-gray-500">
+                <label for="message" class="text-white text-lg">Message</label>
+                <input placeholder="Enter your message" id="message" class="ring-white ring-1 p-3 placeholder:text-gray-500 h-32 align-top">
+                <button class="bg-white hover:bg-red-500 text-black hover:text-white p-4 py-3 text-xl hover:gap-6 transition-all duration-300">
+                    Send Message
+                </button>
+            </div>
+        </section>
+        <footer class="bg-black md:flex hidden items-center justify-center p-8 overflow-hidden">
+            <h1 class="w-full text-center translate-y-[30%] text-[clamp(13rem,12vw,10rem)] font-bold uppercase leading-none bg-gradient-to-b from-white bg-clip-text text-transparent whitespace-nowrap">
+                EL KHAMLICHI
+            </h1>
+        </footer>
+    </main>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script>
+        lucide.createIcons();
+
+        document.querySelectorAll('.skill-container').forEach(container => {
+            container.addEventListener('click', () => {
+                document.querySelectorAll('.skill-details').forEach(details => {
+                    details.classList.remove('h-auto');
+                    details.classList.add('h-0');
+                });
+                const details = container.querySelector('.skill-details');
+                if (details.classList.contains('h-0')) {
+                    details.classList.remove('h-0');
+                    details.classList.add('h-auto');
+                } else {
+                    details.classList.remove('h-auto');
+                    details.classList.add('h-0');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
